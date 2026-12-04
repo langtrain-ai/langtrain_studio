@@ -52,7 +52,7 @@ export class AuthError extends Error {
     }
 
     static userNotFound() {
-        return new AuthError('USER_NOT_FOUND', 'No account found with this email. Please sign up at langtrain.xyz');
+        return new AuthError('USER_NOT_FOUND', 'No account found with this email. Please sign up at langtrain.dev');
     }
 
     static networkError() {

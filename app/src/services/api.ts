@@ -12,7 +12,7 @@ export const API_CONFIG = {
         return settings.get().apiBaseUrl;
     },
     version: 'v1',
-    webURL: 'https://app.langtrain.xyz',
+    webURL: 'https://app.langtrain.dev',
 
     get apiURL() {
         return settings.getApiUrl(this.version);

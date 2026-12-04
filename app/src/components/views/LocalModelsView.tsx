@@ -126,7 +126,7 @@ export function LocalModelsView() {
                     <Crown size={48} className="pro-icon" />
                     <h2>Pro Feature</h2>
                     <p>{proAccess.message}</p>
-                    <a href="https://app.langtrain.xyz/billing" target="_blank" rel="noopener" className="upgrade-btn">
+                    <a href="https://app.langtrain.dev/billing" target="_blank" rel="noopener" className="upgrade-btn">
                         Upgrade to Pro
                     </a>
                 </div>

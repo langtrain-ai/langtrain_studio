@@ -3,7 +3,7 @@
 <div align="center">
   <img src="public/langtrain-app-logo.svg" alt="Langtrain Logo" width="128" height="128">
   
-  **The unified desktop studio for [Langtrain](https://langtrain.xyz) — Autonomous Agents, LLM Fine-Tuning, and Serving**
+  **The unified desktop studio for [Langtrain](https://langtrain.dev) — Autonomous Agents, LLM Fine-Tuning, and Serving**
   
   [![Tauri](https://img.shields.io/badge/Tauri-2.0-blue?logo=tauri)](https://tauri.app)
   [![React](https://img.shields.io/badge/React-19-blue?logo=react)](https://react.dev)
@@ -24,7 +24,7 @@
 - 🚀 **vLLM Serving** — Spin up optimized inference engines with real-time token streaming
 - 📊 **Analytics & Telemetry** — Monitor token throughput, cost estimation, and job completion metrics
 - 💾 **Local & Offline Models** — Connect to local Ollama / LM Studio or local weight checkouts
-- ⚙️ **Configurable Endpoints** — Switch seamlessly between Cloud (`api.langtrain.xyz`) and local dev servers (`localhost:8000`)
+- ⚙️ **Configurable Endpoints** — Switch seamlessly between Cloud (`api.langtrain.dev`) and local dev servers (`localhost:8000`)
 
 ---
 
@@ -85,8 +85,8 @@ pnpm tauri build
 Langtrain Studio supports both cloud infrastructure and self-hosted environments:
 
 1. **Cloud Production** (default):
-   - **Backend API**: `https://api.langtrain.xyz` (auto-routes through `/api/v1`)
-   - **Web / Auth**: `https://app.langtrain.xyz` and `https://auth.langtrain.xyz`
+   - **Backend API**: `https://api.langtrain.dev` (auto-routes through `/api/v1`)
+   - **Web / Auth**: `https://app.langtrain.dev` and `https://auth.langtrain.dev`
 2. **Local Self-Hosted**:
    - Navigate to **Settings → API Settings** in the app.
    - Click **Local Server (:8000)** or enter `http://localhost:8000`.
@@ -119,4 +119,4 @@ langtrain_studio_desktop/
 
 ## License
 
-MIT © [Langtrain AI](https://langtrain.xyz)
+MIT © [Langtrain AI](https://langtrain.dev)

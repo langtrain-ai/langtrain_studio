@@ -78,7 +78,7 @@ pub async fn check_pro_access(auth_token: Option<String>) -> ProAccessResult {
                 message: if is_pro {
                     "Pro subscription verified".to_string()
                 } else {
-                    "Upgrade to Pro to use offline features. Visit app.langtrain.xyz/billing".to_string()
+                    "Upgrade to Pro to use offline features. Visit app.langtrain.dev/billing".to_string()
                 },
                 days_until_expiry: live_result.expires_at.map(|exp| {
                     let now = now_unix() as i64;
@@ -137,7 +137,7 @@ struct LiveSubscription {
 async fn verify_live(token: &str) -> Result<LiveSubscription, String> {
     let client = reqwest::Client::new();
     let res = client
-        .get("https://api.langtrain.xyz/v1/subscription/status")
+        .get("https://api.langtrain.dev/v1/subscription/status")
         .header("Authorization", format!("Bearer {}", token))
         .header("User-Agent", "Langtrain-Studio-Desktop/1.0")
         .timeout(std::time::Duration::from_secs(10))

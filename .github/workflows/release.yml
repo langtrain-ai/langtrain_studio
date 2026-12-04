@@ -98,7 +98,7 @@ jobs:
           releaseDraft: false
           prerelease: false
 
-      # Tells api.langtrain.xyz about the new downloads (the site's download page).
+      # Tells api.langtrain.dev about the new downloads (the site's download page).
       - name: Register downloads
         if: env.RELEASE_API_KEY != ''
         shell: bash
@@ -114,10 +114,10 @@ jobs:
           for f in $files; do
             kind="${f%%:*}"; name="${f#*:}"
             arch="${{ matrix.arch }}"; [ "${{ matrix.platform }}" = linux ] && arch="$kind"
-            curl -fsS -X POST "https://api.langtrain.xyz/v1/releases/ci" \
+            curl -fsS -X POST "https://api.langtrain.dev/v1/releases/ci" \
               -H "X-Release-API-Key: $RELEASE_API_KEY" -H "Content-Type: application/json" \
               -d "{\"version\":\"$v\",\"platform\":\"${{ matrix.platform }}\",\"architecture\":\"$arch\",\"download_url\":\"$base/$name\",\"status\":\"active\",\"changelog\":\"See https://github.com/${{ github.repository }}/releases/tag/${GITHUB_REF_NAME}\"}" \
-              || echo "::warning::Could not register $name with api.langtrain.xyz"
+              || echo "::warning::Could not register $name with api.langtrain.dev"
           done
 
   engine:

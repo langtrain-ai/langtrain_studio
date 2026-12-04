@@ -147,7 +147,7 @@ export function CoWorkView() {
                     <Crown size={48} className="pro-icon" />
                     <h2>Co-Work — Pro Feature</h2>
                     <p>Code alongside an AI assistant running entirely on your machine. Upgrade to Pro to unlock.</p>
-                    <a href="https://app.langtrain.xyz/billing" target="_blank" rel="noopener" className="upgrade-btn">
+                    <a href="https://app.langtrain.dev/billing" target="_blank" rel="noopener" className="upgrade-btn">
                         Upgrade to Pro
                     </a>
                 </div>

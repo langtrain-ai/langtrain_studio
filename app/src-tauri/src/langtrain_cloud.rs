@@ -73,7 +73,7 @@ pub fn list_cloud_models(api_key: String) -> Result<Vec<CloudModel>, String> {
         .map_err(|e| format!("Failed to build HTTP client: {}", e))?;
 
     let response = client
-        .get("https://api.langtrain.xyz/api/v1/models")
+        .get("https://api.langtrain.dev/api/v1/models")
         .query(&[("format", "gguf"), ("limit", "50")])
         .header("Authorization", format!("Bearer {}", api_key))
         .header("Content-Type", "application/json")
@@ -227,7 +227,7 @@ pub fn check_cloud_connection(api_key: String) -> Result<serde_json::Value, Stri
         .map_err(|e| format!("Failed to build HTTP client: {}", e))?;
 
     let response = client
-        .get("https://api.langtrain.xyz/api/v1/me")
+        .get("https://api.langtrain.dev/api/v1/me")
         .header("Authorization", format!("Bearer {}", api_key))
         .header("Content-Type", "application/json")
         .send()
