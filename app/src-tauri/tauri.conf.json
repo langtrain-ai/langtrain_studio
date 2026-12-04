@@ -23,7 +23,7 @@
       }
     ],
     "security": {
-      "csp": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' http://127.0.0.1:11435 https://api.langtrain.xyz https://app.langtrain.xyz https://www.langtrain.xyz https://huggingface.co"
+      "csp": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' http://127.0.0.1:11435 https://api.langtrain.dev https://app.langtrain.dev https://www.langtrain.dev https://huggingface.co"
     }
   },
   "bundle": {

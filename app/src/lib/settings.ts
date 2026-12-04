@@ -7,7 +7,7 @@ export interface AppSettings {
 }
 
 const DEFAULT_SETTINGS: AppSettings = {
-    apiBaseUrl: 'https://api.langtrain.xyz',
+    apiBaseUrl: 'https://api.langtrain.dev',
     requestTimeoutMs: 30000,
     maxRetries: 3,
     theme: 'dark'

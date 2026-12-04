@@ -150,7 +150,7 @@ function APISettings() {
                         type="text"
                         value={baseUrl}
                         onChange={(e) => setBaseUrl(e.target.value)}
-                        placeholder="https://api.langtrain.xyz"
+                        placeholder="https://api.langtrain.dev"
                         style={{
                             flex: 1,
                             padding: '8px 12px',
@@ -171,8 +171,8 @@ function APISettings() {
                         className="button button--ghost"
                         style={{ fontSize: '11px', padding: '4px 8px' }}
                         onClick={() => {
-                            setBaseUrl('https://api.langtrain.xyz');
-                            settings.save({ apiBaseUrl: 'https://api.langtrain.xyz' });
+                            setBaseUrl('https://api.langtrain.dev');
+                            settings.save({ apiBaseUrl: 'https://api.langtrain.dev' });
                         }}
                     >
                         Production (Cloud)

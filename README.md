@@ -60,7 +60,7 @@ CI refuses a tag that does not match `VERSION`.
 
 macOS builds are signed and notarised when the `APPLE_*` secrets are set;
 without them they are still built, and macOS asks for right-click > Open on
-first launch. `RELEASE_API_KEY` registers the downloads with api.langtrain.xyz.
+first launch. `RELEASE_API_KEY` registers the downloads with api.langtrain.dev.
 
 ## History
 
