@@ -105,3 +105,17 @@ jobs:
       # that pyproject.toml is complete.
       - run: pip install -e ".[dev]"
       - run: python -m pytest -q tests
+
+  # Branch protection on main requires a check named "verify". It passes only
+  # when every job above succeeded, so the matrix can change without touching
+  # the protection rule.
+  verify:
+    if: always()
+    needs: [version, app, engine, langtune]
+    runs-on: ubuntu-latest
+    steps:
+      - name: All CI jobs passed
+        run: |
+          results='${{ toJSON(needs.*.result) }}'
+          echo "$results"
+          if echo "$results" | grep -qvE '^\[|^\]|"success",?$'; then exit 1; fi
